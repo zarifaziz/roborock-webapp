@@ -60,7 +60,7 @@ class Config:
     gateway: str            # "fake" | "live"
     email: str
     duid: str
-    carpet_rise_value: int  # firmware int for "Rise", discovered via discover.py
+    carpet_rise_value: int  # firmware int for the app's "Vacuum Only" (3 on a Qrevo L Pro), via discover.py
     carpet_avoid_value: int
     poll_interval_sec: float
     app_port: int

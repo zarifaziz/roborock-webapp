@@ -68,8 +68,9 @@ async def test_discover_with_a_duid_but_no_carpet_values_prints_the_snapshot(
     assert capsys.readouterr().out == (
         "gateway mode : live\n"
         "status       : state=charging battery=100 docked=True in_cleaning=False\n"
-        "carpet value : 1  (set carpet Rise, then Avoid, in the Roborock app and run "
-        "discover after each to capture both values)\n"
+        "carpet value : 1  (pick Vacuum Only, then Avoid Carpet, in the Roborock app with the "
+        "robot docked and idle, and run discover after each. Vac & Mop is a different value "
+        "and mops the rug)\n"
         "rooms:\n"
         "    16  Living Room\n"
         "    17  Kitchen\n"

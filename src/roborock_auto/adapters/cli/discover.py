@@ -52,8 +52,9 @@ async def main() -> None:
 
         carpet = await _section("carpet", gw.get_carpet_value())
         if carpet is not None:
-            _p(f"carpet value : {carpet}  (set carpet Rise, then Avoid, in the Roborock app "
-               f"and run discover after each to capture both values)")
+            _p(f"carpet value : {carpet}  (pick Vacuum Only, then Avoid Carpet, in the Roborock "
+               f"app with the robot docked and idle, and run discover after each. Vac & Mop is a "
+               f"different value and mops the rug)")
 
         rooms = await _section("rooms", gw.list_rooms())
         if rooms is not None:
